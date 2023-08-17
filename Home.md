@@ -1,6 +1,31 @@
 Spring Boot Annotations
 https://www.jrebel.com/blog/spring-annotations-cheat-sheet
 
+https://stackify.com/streams-guide-java-8/
+### Java Stream Creation
+
+private static Employee[] arrayOfEmps = {
+    new Employee(1, "Jeff Bezos", 100000.0), 
+    new Employee(2, "Bill Gates", 200000.0), 
+    new Employee(3, "Mark Zuckerberg", 300000.0)
+};
+
+Stream.of(arrayOfEmps);
+
+private static List<Employee> empList = Arrays.asList(arrayOfEmps);
+empList.stream();
+
+Stream.of(arrayOfEmps[0], arrayOfEmps[1], arrayOfEmps[2]);
+Or simply using Stream.builder():
+
+Stream.Builder<Employee> empStreamBuilder = Stream.builder();
+
+empStreamBuilder.accept(arrayOfEmps[0]);
+empStreamBuilder.accept(arrayOfEmps[1]);
+empStreamBuilder.accept(arrayOfEmps[2]);
+
+Stream<Employee> empStream = empStreamBuilder.build();
+
 https://www.geeksforgeeks.org/program-to-add-two-fractions/
 // Java program to add 2 fractions
 
