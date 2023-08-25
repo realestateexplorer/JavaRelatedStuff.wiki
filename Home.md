@@ -1,3 +1,18 @@
+How to Use the List.Sort() Method in Java
+
+https://www.freecodecamp.org/news/how-to-sort-a-list-in-java/
+
+import java.util.Arrays;
+import java.util.List;
+
+public class Main {
+    public static void main(String[] args) {
+        List<Integer> numbers = Arrays.asList(5, 3, 2, 4, 1);
+        numbers.sort(null);
+        System.out.println(numbers); // prints [1, 2, 3, 4, 5]
+    }
+}
+
 Spring Boot Annotations
 https://www.jrebel.com/blog/spring-annotations-cheat-sheet
 
