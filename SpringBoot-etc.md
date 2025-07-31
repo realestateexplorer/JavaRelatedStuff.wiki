@@ -498,3 +498,5 @@ You don't write the implementation! Spring Data JPA understands the method name,
 *   **Database Independence:** Because you're not writing SQL directly, you can (in theory) switch your underlying database (e.g., from PostgreSQL to MySQL) by just changing the configuration and driver. Hibernate handles generating the correct SQL "dialect."
 *   **Type Safety:** You work with Java objects and methods, not error-prone strings of SQL. The compiler can catch many errors for you.
 ***
+what is Jakarta in Spring boot?
+***
